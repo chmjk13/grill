@@ -1,14 +1,15 @@
 ---
 name: grill
 description: >-
-  Grill：交互式探索、理解并总结用户的真实意图。
-  用户说 grill、skill grill、探索真实意图、先给结论我纠正、交互式学规则 时使用。
-  先对用户这句话下意图判断，等人纠偏，再收成可执行规则。不要自动跳进最近业务仓库。
+  Use when the user says "grill", "grill me", "grill me.",
+  skill grill, /grill, or asks to explore real intent.
+  Grill 交互式探索用户真实意图：先对当前这句话下判断，等人纠偏，再收成规则。
+  不要自动跳进最近业务仓库。
 compatibility: "Cursor, Claude Code, Codex, Trae, OpenClaw/Workbuddy, and any host that loads SKILL.md"
 license: MIT
 metadata:
   author: chmjk13
-  aliases: [skill, grill, skill-grill]
+  aliases: [grill, grill-me, "grill me", skill-grill, skill]
 ---
 
 # Grill · 交互式意图探索
@@ -19,7 +20,7 @@ Agent **先给出意图判断**，人只纠偏，当场收成可检验的 if/the
 
 ## 何时用 / 不用
 
-**用：** 需求含糊、口径只在用户脑子里、你已经开始猜他要什么、或用户明确说 grill。
+**用：** 需求含糊、口径只在用户脑子里、你已经开始猜他要什么、或用户说 `grill` / `grill me`。
 
 **不用：** 意图已写清、单点 bug、事实查询、用户只要直接改代码。
 

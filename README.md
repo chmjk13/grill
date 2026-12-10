@@ -25,7 +25,9 @@ git clone git@github.com:chmjk13/grill.git
 
 ## 用法
 
-对 Agent 说：`grill`、`探索真实意图`、`先给结论我纠正`。
+对 Agent 说：`grill` 或 `grill me`（整句触发词；不要写成 `grill cursor`）。
+
+Cursor 只在**新开的 Agent 对话**里刷新用户 skills。装好后须新开聊天；当前长会话里打触发词，目录里可能还没有 grill。
 
 Agent 应先对你**当前这句话**下判断，再根据 `同意` / 纠正句收规则。不要自动去翻最近打开的仓库。只有你点名真实样本时才用数据对齐口径。
 
