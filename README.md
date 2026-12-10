@@ -1,9 +1,11 @@
 # Grill
 
-交互式意图探索 skill：用真实案例 **先给结论 → 人纠偏 → 归纳规则 → 冻结文档**。  
-仓库名 / 技能名都是 **grill**；触发词也认 `skill grill`。
+交互式意图探索 skill： **先判断你要什么 → 你纠偏 → 归纳规则 → 冻结**。  
+仓库名 / 技能名都是 **grill**；也认 `skill grill`。
 
-不是机器学习。是可审查的规则归纳，给 Cursor、Claude Code、Codex、Trae、OpenClaw/Workbuddy 等能加载 `SKILL.md` 的宿主用。
+对象是**用户真实意图**，不是某个业务项目。报销组队纠偏只是催生它的练习，不是产品范围。
+
+给 Cursor、Claude Code、Codex、Trae、OpenClaw/Workbuddy 等能加载 `SKILL.md` 的宿主用。
 
 ## 安装
 
@@ -11,7 +13,7 @@
 git clone git@github.com:chmjk13/grill.git
 ```
 
-把 `SKILL.md` 拷到宿主的 skills 目录，文件夹名 `grill`：
+把本目录拷到宿主 skills 下，文件夹名 `grill`：
 
 | 宿主 | 路径 |
 |---|---|
@@ -21,15 +23,13 @@ git clone git@github.com:chmjk13/grill.git
 | Trae | 其 skills 扫描目录下的 `grill/` |
 | OpenClaw / Workbuddy | `~/.agents/skills/grill/` 或项目 `.agents/skills/grill/` |
 
-项目内也可以放 `.cursor/skills/grill/` 或 `.agents/skills/grill/`。
-
 ## 用法
 
-对 Agent 说：`grill`、`用真实数据纠偏`、`先给结论我纠正`。
+对 Agent 说：`grill`、`探索真实意图`、`先给结论我纠正`。
 
-Agent 应从仓库/库/导出表取真实样本，每案先下判断，再根据 `同意` / 纠正句 / `跳过同类` 收规则。未冻结前不改生产主链。
+Agent 应先对你**当前这句话**下判断，再根据 `同意` / 纠正句收规则。不要自动去翻最近打开的仓库。只有你点名真实样本时才用数据对齐口径。
 
-协议正文见 [`SKILL.md`](SKILL.md)。
+协议见 [`SKILL.md`](SKILL.md)。
 
 ## 许可
 
