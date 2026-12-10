@@ -1,0 +1,6 @@
+interface:
+  display_name: "Grill"
+  short_description: "交互式探索用户真实意图：先给判断，按纠偏归纳规则"
+  default_prompt: "grill me"
+policy:
+  allow_implicit_invocation: true
