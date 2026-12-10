@@ -1,0 +1,6 @@
+interface:
+  display_name: "Grill"
+  short_description: "用真实案例交互纠偏，探索真实意图并归纳可执行规则"
+  default_prompt: "Use $grill to 用真实数据交互纠偏，先给判断再根据我的反馈归纳规则。"
+policy:
+  allow_implicit_invocation: true
