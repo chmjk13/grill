@@ -7,7 +7,7 @@ description: >-
 compatibility: "Cursor, Claude Code, Codex, Trae, OpenClaw/Workbuddy, and any host that loads SKILL.md"
 license: MIT
 metadata:
-  author: chmjk12-sketch
+  author: chmjk13
   aliases: [skill, grill, skill-grill]
 ---
 

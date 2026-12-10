@@ -8,7 +8,7 @@
 ## 安装
 
 ```bash
-git clone git@github.com:chmjk12-sketch/grill.git
+git clone git@github.com:chmjk13/grill.git
 ```
 
 把 `SKILL.md` 拷到宿主的 skills 目录，文件夹名 `grill`：
